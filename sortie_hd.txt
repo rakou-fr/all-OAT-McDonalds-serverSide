@@ -1,0 +1,29 @@
+=== DASHBOARD (OpenCV Template Matching) ===
+OEPE (sec) : 118
+OEPE (prod/cmd) : 2
+R2P (sec) : 84
+R2P (prod/cmd) : 1
+L1 Sandwichs : 3
+L1 Init : 26
+L1 Assem : 48
+L2 Sandwichs : 1
+L2 Init : 18
+L2 Assem : 35
+L3 Sandwichs : 2
+L3 Init : 31
+L3 Assem : 56
+L4 Sandwichs : 1
+L4 Init : 14
+L4 Assem : 29
+KIOSK (prod/cmd) : 4
+KIOSK (sec) : 112
+CAISSE (prod/cmd) : 1
+CAISSE (sec) : 68
+DRIVE PIETON (prod/cmd) : 2
+DRIVE PIETON (sec) : 135
+CLICK&COLLECT (prod/cmd) : 3
+CLICK&COLLECT (sec) : 74
+LAD (prod/cmd) : 2
+LAD (sec) : 162
+MC CAFE (prod/cmd) : 1
+MC CAFE (sec) : 52

@@ -1,0 +1,40 @@
+[
+  { "name": "OEPE (sec)",              "x": 608,  "y": 25,  "w": 180, "h": 88, "is_time": true,  "enabled": true },
+  { "name": "OEPE (prod/cmd)",         "x": 579,  "y": 128, "w": 160, "h": 36, "is_time": false, "enabled": true },
+  { "name": "R2P (sec)",               "x": 1038, "y": 25,  "w": 180, "h": 88, "is_time": true,  "enabled": true },
+  { "name": "R2P (prod/cmd)",          "x": 1004, "y": 128, "w": 160, "h": 36, "is_time": false, "enabled": true },
+
+  { "name": "L1 Sandwichs",            "x": 8,    "y": 300, "w": 36,  "h": 32, "is_time": false, "enabled": true },
+  { "name": "L1 Init",                 "x": 126,  "y": 348, "w": 140, "h": 52, "is_time": true,  "enabled": true },
+  { "name": "L1 Assem",                "x": 126,  "y": 420, "w": 140, "h": 54, "is_time": true,  "enabled": true },
+
+  { "name": "L2 Sandwichs",            "x": 328,  "y": 300, "w": 36,  "h": 32, "is_time": false, "enabled": true },
+  { "name": "L2 Init",                 "x": 446,  "y": 348, "w": 140, "h": 52, "is_time": true,  "enabled": true },
+  { "name": "L2 Assem",                "x": 446,  "y": 420, "w": 140, "h": 54, "is_time": true,  "enabled": true },
+
+  { "name": "L3 Sandwichs",            "x": 648,  "y": 300, "w": 36,  "h": 32, "is_time": false, "enabled": true },
+  { "name": "L3 Init",                 "x": 766,  "y": 348, "w": 140, "h": 52, "is_time": true,  "enabled": true },
+  { "name": "L3 Assem",                "x": 766,  "y": 420, "w": 140, "h": 54, "is_time": true,  "enabled": true },
+
+  { "name": "L4 Sandwichs",            "x": 968,  "y": 300, "w": 36,  "h": 32, "is_time": false, "enabled": true },
+  { "name": "L4 Init",                 "x": 1086, "y": 348, "w": 140, "h": 52, "is_time": true,  "enabled": true },
+  { "name": "L4 Assem",                "x": 1086, "y": 420, "w": 140, "h": 54, "is_time": true,  "enabled": true },
+
+  { "name": "KIOSK (prod/cmd)",        "x": 12,   "y": 602, "w": 140, "h": 28, "is_time": false, "enabled": true },
+  { "name": "KIOSK (sec)",             "x": 14,   "y": 640, "w": 152, "h": 44, "is_time": true,  "enabled": true },
+
+  { "name": "CAISSE (prod/cmd)",       "x": 224,  "y": 602, "w": 140, "h": 28, "is_time": false, "enabled": true },
+  { "name": "CAISSE (sec)",            "x": 226,  "y": 640, "w": 152, "h": 44, "is_time": true,  "enabled": true },
+
+  { "name": "DRIVE PIETON (prod/cmd)", "x": 436,  "y": 602, "w": 140, "h": 28, "is_time": false, "enabled": true },
+  { "name": "DRIVE PIETON (sec)",      "x": 438,  "y": 640, "w": 152, "h": 44, "is_time": true,  "enabled": true },
+
+  { "name": "CLICK&COLLECT (prod/cmd)","x": 648,  "y": 602, "w": 140, "h": 28, "is_time": false, "enabled": true },
+  { "name": "CLICK&COLLECT (sec)",     "x": 650,  "y": 640, "w": 152, "h": 44, "is_time": true,  "enabled": true },
+
+  { "name": "LAD (prod/cmd)",          "x": 860,  "y": 602, "w": 140, "h": 28, "is_time": false, "enabled": true },
+  { "name": "LAD (sec)",               "x": 862,  "y": 640, "w": 152, "h": 44, "is_time": true,  "enabled": true },
+
+  { "name": "MC CAFE (prod/cmd)",      "x": 1072, "y": 602, "w": 140, "h": 28, "is_time": false, "enabled": true },
+  { "name": "MC CAFE (sec)",           "x": 1074, "y": 640, "w": 152, "h": 44, "is_time": true,  "enabled": true }
+]
